@@ -1,0 +1,18 @@
+Apples harvested: 6
+Length of the snake: 7
+------------------------------
+Apples harvested: 1
+Length of the snake: 2
+------------------------------
+Apples harvested: 2
+Length of the snake: 3
+------------------------------
+Apples harvested: 0
+Length of the snake: 1
+------------------------------
+Apples harvested: 0
+Length of the snake: 1
+------------------------------
+Apples harvested: 9
+Length of the snake: 10
+------------------------------
